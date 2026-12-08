@@ -2,9 +2,8 @@
    All the looks of the website: colors, layout and animations. */
 
 /* Colors and theme. Light "shallow lagoon" values first, then the dark "deep ocean" values. */
-:root{--s1:#d4f6fc;--s2:#8fdcf0;--s3:#3fa9d4;--glass:rgba(255,255,255,.55);--ink:#08334d;--mute:#3d6a85;--line:rgba(8,51,77,.2);--acc:#ff9b85;--accink:#4a1308;--err:#8f2016;--errbg:rgba(255,222,216,.9);--inp:rgba(255,255,255,.72);--hi:#0a7fb8;
+:root{--s1:#0c557a;--s2:#06304d;--s3:#021a2e;--glass:rgba(8,40,64,.58);--ink:#e6f9ff;--mute:#9cc7da;--line:rgba(160,225,255,.25);--acc:#ff9b85;--accink:#4a1308;--err:#ffb3a8;--errbg:rgba(90,30,26,.75);--inp:rgba(2,26,46,.6);--hi:#7fd6ff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--s1:#0c557a;--s2:#06304d;--s3:#021a2e;--glass:rgba(8,40,64,.58);--ink:#e6f9ff;--mute:#9cc7da;--line:rgba(160,225,255,.25);--inp:rgba(2,26,46,.6);--err:#ffb3a8;--errbg:rgba(90,30,26,.75);--hi:#7fd6ff}}
 :root[data-theme="dark"]{--s1:#0c557a;--s2:#06304d;--s3:#021a2e;--glass:rgba(8,40,64,.58);--ink:#e6f9ff;--mute:#9cc7da;--line:rgba(160,225,255,.25);--inp:rgba(2,26,46,.6);--err:#ffb3a8;--errbg:rgba(90,30,26,.75);--hi:#7fd6ff}
 *{box-sizing:border-box}html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;min-height:100%;background:var(--s2);color:var(--ink);font:16px/1.55 "Outfit","Trebuchet MS",system-ui,sans-serif}
